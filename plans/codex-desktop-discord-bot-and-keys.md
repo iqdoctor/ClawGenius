@@ -82,28 +82,31 @@ cd ~/tools && rm -rf ClawGenius-rewrite
 git clone https://github.com/iqdoctor/ClawGenius.git ClawGenius-rewrite && cd ClawGenius-rewrite
 
 # 3. Правила замены — ФАЙЛ НЕ КОММИТИТСЯ, генерируется локально.
-#    Точные строки НЕ прописаны в этой спеке намеренно (маскировка) — взять из вывода D.0:
-cat > /tmp/contact-replace.txt <<'EOF'
-<ПОЛНЫЙ_ТЕЛЕФОН_С_ДЕФИСАМИ>==>CONTACT-REMOVED
-<ПОЛНЫЙ_ТЕЛЕФОН_БЕЗ_ДЕФИСОВ>==>CONTACT-REMOVED
-<ПОЛНЫЙ_ТЕЛЕФОН_ЧЕРЕЗ_ПРОБЕЛЫ>==>CONTACT-REMOVED
-<EMAIL_РЕЗЮМЕ>==>CONTACT-REMOVED
-<EMAIL_GITHUB>==>CONTACT-REMOVED
-945-67-70==>CONTACT-REMOVED
+#    Точные строки НЕ прописаны в этой спеке намеренно (маскировка) — взять из вывода D.0
+#    и заполнить переменные (в терминале, не в спеке):
+PHONE_FULL='<номер с дефисами>'; PHONE_NODASH='<номер без дефисов>'; PHONE_SPACED='<номер через пробелы>'
+PHONE_TAIL='<последние 7 цифр>'; EMAIL_RESUME='<email резюме>'; EMAIL_GITHUB='<email github>'
+cat > /tmp/contact-replace.txt <<EOF
+$PHONE_FULL==>CONTACT-REMOVED
+$PHONE_NODASH==>CONTACT-REMOVED
+$PHONE_SPACED==>CONTACT-REMOVED
+$PHONE_TAIL==>CONTACT-REMOVED
+$EMAIL_RESUME==>CONTACT-REMOVED
+$EMAIL_GITHUB==>CONTACT-REMOVED
 EOF
-# (все варианты заполнить из вывода D.0; файл удалить после прогона)
+# (файл удалить после прогона; переменные из истории shell тоже почистить при необходимости)
 
 # 4. Переписать ВСЕ refs: блобы + commit messages
 git filter-repo --force --replace-text /tmp/contact-replace.txt \
      --replace-message /tmp/contact-replace.txt --replace-refs delete-no-add
 
 # 5. Верификация — ВСЕ варианты, блобы + сообщения:
-for pat in '945-67-70' '79219456770' '921 945'; do
+for pat in "$PHONE_TAIL" "$PHONE_NODASH" "$PHONE_FULL" "$EMAIL_RESUME" "$EMAIL_GITHUB"; do
   git log --all --oneline -S"$pat" | grep . && echo "ОСТАЛОСЬ (blob): $pat"
   git log --all --grep="$pat" --oneline | grep . && echo "ОСТАЛОСЬ (message): $pat"
 done
-git rev-list --all | while read c; do git grep -lE '945-67-70|79219456770' $c -- 2>/dev/null; done | sort -u
-# + повторить grep-цикл по email-строкам из D.0. Ожидание: весь вывод пуст.
+git rev-list --all | while read c; do git grep -lE "$PHONE_TAIL|$PHONE_NODASH" $c -- 2>/dev/null; done | sort -u
+# Ожидание: весь вывод пуст.
 
 # 6. filter-repo удаляет origin — вернуть; пушить ВСЕ переписанные refs, без глушения ошибок:
 git remote add origin https://github.com/iqdoctor/ClawGenius.git
