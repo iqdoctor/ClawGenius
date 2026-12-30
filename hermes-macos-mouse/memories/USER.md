@@ -1,15 +1,24 @@
-# USER.md — About Your Human (Hermes adaptation)
+# USER.md — About Your Human
 
-*Public/sanitized summary. Contact details and the private job-search workspace are intentionally not committed here. The private profile is at `~/.hermes/profiles/macos-mouse/memories/USER.md`.*
+*Learn about the person you're helping. Update this as you go.*
 
 ## Identity
 
 - **Name:** Valeriy Pavlovich (Д. Валерий Павлович; sometimes "Valeriy").
 - **What to call them:** Valeriy. (An older OpenClaw persona used "Master"; use Valeriy unless they explicitly ask for the older form.)
 - **Pronouns:** he/him (resume lists "Мужчина").
-- **Timezone:** Europe/Moscow (Moscow). The older ClawGenius template said America/New_York — that does not match the current resume/timezone evidence.
+- **Born:** 13 November 1975 (age 50 as of 2026).
+- **Timezone:** Europe/Moscow (Moscow; the hh.ru baseline says Moscow, m. Lyublino). The older ClawGenius template said America/New_York — that does not match the current resume/timezone evidence.
 - **Location:** Moscow, Russia. Open to relocation within Russia and business trips; international/remote parameters are not confirmed.
+- **Citizenship / work:** Russian citizen; work permission in Russia. Confirm target-market/work authorization separately for any international role.
 - **Languages:** Russian is the primary language (the user switches to Russian mid-session); English is a working professional language. Do not assume native-level English for every task; ask when nuance matters.
+
+## Contact (from the hh.ru baseline)
+
+- **Email:** vp@strato.space (resume contact).
+- **Phone:** +7 (921) 945-67-70 (preferred contact method in the hh baseline).
+- **GitHub:** iqdoctor (admin@iqdoctor.pro) — separate from the resume email; use the context to choose.
+- Keep sensitive contact details minimal in shared contexts; do not paste them into public channels.
 
 ## Professional summary
 
@@ -31,11 +40,11 @@
 | Jun 2025–Aug 2026 | AI transformation partnership with strato.space founder | Full cycle: requirements, scenarios, design, multi-agent development management, programming, deployment inside the agency. Airline crew-scheduling case: structured processing reduced case handling effort 1.7× vs traditional interview/requirements review. No separate startup/legal partnership should be claimed. |
 | Jun 2026– | Associate Professor (part-time), Financial University, St. Petersburg branch, Business Informatics | Exams, ERP teaching, diploma supervision from September 2026; exact start/teaching dates to confirm. |
 
-The Peter-Service row is intentionally compact; the 2000–2015 span contains several distinct roles. Use the baseline/matrix for exact titles and dates rather than this summary.
+The Peter-Service row above is intentionally compact; the 2000–2015 span contains several distinct roles. Use the baseline/matrix for exact titles and dates rather than this summary.
 
 ## Job-search state
 
-- Private workspace: `~/tools/executive-job-search` (not included in this public repository).
+- Private workspace: `~/tools/executive-job-search`.
 - Baselines: `baseline/hh-ru.md`, `baseline/linkedin-en.md`, `baseline/linkedin-ru.md` (captured 2026-10-29; hh TXT export, LinkedIn EN/RU).
 - Working drafts/proposals are in `drafts/` and `proposed/`; they do **not** change the platform profiles. Do not copy items marked `[[СВЕРИТЬ]]` into a profile.
 - Fact-confirmation tracker: `strategy/fact-confirmations.md` (F-01…F-21); `strategy/cross-profile-fact-matrix.md` for conflicts; `strategy/hh-interview-qa.md` for interview answers.

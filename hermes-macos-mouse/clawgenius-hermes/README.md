@@ -6,7 +6,7 @@
 
 This folder adapts that operating model to a **Hermes profile** (`macos-mouse`) on the actual local machine: MacBook Pro 15" 2017 (`MacBookPro14,3`), Intel i7-7700HQ (4C/8T), 16 GB RAM, macOS 13.7.8, 8 logical CPUs, ~250 GB SSD.
 
-The fork is current with upstream `gaperton/ClawGenius` at `15ccfde1e7ddb94c26e9a4fd8b2cbb626cfeaa9e` (`iqdoctor/ClawGenius` and `strato-space/ClawGenius`). This folder is committed on branch `hermes/macos-mouse-adaptation` in `iqdoctor/ClawGenius`; `strato-space/ClawGenius` remains the upstream mirror unless you ask to sync this branch there.
+The fork is current with upstream `gaperton/ClawGenius` at `15ccfde1e7ddb94c26e9a4fd8b2cbb626cfeaa9e` (`iqdoctor/ClawGenius` and `strato-space/ClawGenius`). The adaptation is committed on branch `hermes/macos-mouse-adaptation` in `iqdoctor/ClawGenius` (commit `8fdef28`, 16 files); `strato-space/ClawGenius` remains the upstream mirror unless you ask to sync this branch there.
 
 ## What transfers well
 

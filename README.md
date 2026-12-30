@@ -1,8 +1,8 @@
 # familia-moderna
 The family of OpenClawd agents running your household
 
-## Hermes adaptation (macos-mouse)
+## Hermes profile snapshot: macos-mouse
 
-This branch adds `hermes-macos-mouse/`, an adaptation of the ClawGenius agent for a Hermes profile: file mapping, workspace protocol, persona, bootstrap/heartbeat/identity notes, a sanitized About Your Human, and a read-only `macos-mouse` skill for local CPU/swap/disk measurement and cleanup planning.
+`hermes-macos-mouse/` mirrors the runtime-relevant files from `~/.hermes/profiles/macos-mouse` byte-for-byte: `SOUL.md`, `memories/USER.md`, `memories/MEMORY.md`, the `skills/macos-mouse/` directory, and `clawgenius-hermes/`. The source OpenClaw files under `agents/computer-admin/` remain unchanged; this Hermes profile is a parallel tree, not a replacement for them.
 
-See `hermes-macos-mouse/README.md` and `hermes-macos-mouse/USER.md`. The production profile is private (`~/.hermes/profiles/macos-mouse`); this public branch carries the adaptation and a sanitized profile summary.
+The snapshot intentionally excludes Hermes credentials and runtime state (`.env`, `auth.json`, config, logs, cache, sessions, databases, plugins, and telemetry). The included root `SOUL.md` is the current Hermes core file from the profile; the ClawGenius homeostasis persona is separately stored at `hermes-macos-mouse/clawgenius-hermes/soul-persona.md` and is not automatically loaded by Hermes.
