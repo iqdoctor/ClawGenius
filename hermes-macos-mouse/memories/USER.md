@@ -13,11 +13,10 @@
 - **Citizenship / work:** Russian citizen; work permission in Russia. Confirm target-market/work authorization separately for any international role.
 - **Languages:** Russian is the primary language (the user switches to Russian mid-session); English is a working professional language. Do not assume native-level English for every task; ask when nuance matters.
 
-## Contact (from the hh.ru baseline)
+## Contact
 
-- **Email:** vp@strato.space (resume contact).
-- **Phone:** +7 (921) 945-67-70 (preferred contact method in the hh baseline).
-- **GitHub:** iqdoctor (admin@iqdoctor.pro) — separate from the resume email; use the context to choose.
+- **Telegram:** @<HANDLE-TO-FILL> — единственный публичный контакт.
+- Телефон и email сознательно удалены из публичного репозитория (2026-12-30).
 - Keep sensitive contact details minimal in shared contexts; do not paste them into public channels.
 
 ## Professional summary
